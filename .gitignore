@@ -1,11 +1,13 @@
 .gradle/
 build/
+bin/
 *.class
 *.log
 *.iml
 *.ipr
 *.iws
 .idea/
+.vscode/
 out/
 .settings/
 .project
